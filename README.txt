@@ -1,0 +1,2 @@
+Sweet Sales PH V2.0
+Extract ZIP. Upload index.html, manifest.webmanifest, sw.js and both PNG icons together to an HTTPS static host. Open published URL online first and wait for Offline files ready. Android Chrome: menu > Install app or Add to Home screen. iPhone Safari: Share > Add to Home Screen. Test airplane mode and reopen. Export backup from old app Settings and restore in new app Settings. Data is local to each browser/device, not synced. Keep backups. Never upload backup files to public hosting.
